@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Collection System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📝 Feedback Collection System</h1>
+            <p>Help us improve our services!</p>
+        </header>
+
+        <form id="feedbackForm" class="feedback-form">
+            <!-- Rating Section -->
+            <div class="form-section">
+                <label for="rating">How would you rate our service? (1-5)</label>
+                <div class="rating-container">
+                    <input type="radio" id="star5" name="rating" value="5">
+                    <label for="star5" title="5 stars">★</label>
+                    <input type="radio" id="star4" name="rating" value="4">
+                    <label for="star4" title="4 stars">★</label>
+                    <input type="radio" id="star3" name="rating" value="3">
+                    <label for="star3" title="3 stars">★</label>
+                    <input type="radio" id="star2" name="rating" value="2">
+                    <label for="star2" title="2 stars">★</label>
+                    <input type="radio" id="star1" name="rating" value="1">
+                    <label for="star1" title="1 star">★</label>
+                </div>
+            </div>
+
+            <!-- Name Section -->
+            <div class="form-section">
+                <label for="name">Your Name (Optional)</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name">
+            </div>
+
+            <!-- Email Section -->
+            <div class="form-section">
+                <label for="email">Your Email (Optional)</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+            </div>
+
+            <!-- Category Section -->
+            <div class="form-section">
+                <label>Feedback Category</label>
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="category" value="service"> Customer Service
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="category" value="product"> Product Quality
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="category" value="delivery"> Delivery
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="category" value="website"> Website/App
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="category" value="other"> Other
+                    </label>
+                </div>
+            </div>
+
+            <!-- Comments Section -->
+            <div class="form-section">
+                <label for="comments">Your Feedback</label>
+                <textarea id="comments" name="comments" rows="5" placeholder="Please share your detailed feedback..."></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="submit-btn" id="submitBtn">
+                <span class="btn-text">Submit Feedback</span>
+                <div class="loading-spinner" id="loadingSpinner"></div>
+            </button>
+        </form>
+
+        <!-- Success Message -->
+        <div id="successMessage" class="success-message hidden">
+            <h2>✅ Thank You!</h2>
+            <p>Your feedback has been submitted successfully. We appreciate your time!</p>
+            <button id="newFeedbackBtn" class="new-feedback-btn">Submit New Feedback</button>
+        </div>
+
+        <!-- Feedback Stats -->
+        <div id="statsSection" class="stats-section hidden">
+            <h3>Feedback Statistics</h3>
+            <div id="statsContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
